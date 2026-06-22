@@ -1,0 +1,8 @@
+# Compiled Java class files
+*.class
+
+# VS Code build output
+bin/
+
+# OS cruft
+.DS_Store
